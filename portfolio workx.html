@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Girish Sharma Portfolio</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+header{
+    background:#333;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#555;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+section{
+    padding:40px;
+    max-width:900px;
+    margin:auto;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin:20px 0;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    background:#333;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff6600;
+}
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Girish Sharma</h1>
+<p>Web Developer | Student | Learner</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<div class="card">
+<h2>About Me</h2>
+<p>Hello! My name is <b>Girish Sharma</b>. I am learning Web Development and building projects using HTML, CSS and JavaScript.</p>
+</div>
+</section>
+
+<section id="skills">
+<div class="card">
+<h2>Skills</h2>
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+<li>Basic Web Design</li>
+</ul>
+</div>
+</section>
+
+<section id="projects">
+<div class="card">
+<h2>Projects</h2>
+<p>Portfolio Website</p>
+<p>Calculator using JavaScript</p>
+<p>Simple To-Do App</p>
+</div>
+</section>
+
+<section id="contact">
+<div class="card">
+<h2>Contact Me</h2>
+<p>Email: girish@example.com</p>
+<button onclick="showMessage()">Say Hello</button>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Girish Sharma</p>
+</footer>
+
+<script>
+function showMessage(){
+    alert("Hello! Thanks for visiting Girish Sharma's portfolio.");
+}
+</script>
+
+</body>
+</html>
